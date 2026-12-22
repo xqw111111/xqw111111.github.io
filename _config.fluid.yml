@@ -108,7 +108,7 @@ fun_features:
     enable: true
     element: h1,h2,h3,h4,h5,h6
     # Options: left | right
-    placement: left
+    placement: right
 
     # Options: hover | always
     visible: hover
