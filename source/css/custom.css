@@ -1,0 +1,7 @@
+/* 取消目录的两行限制和省略号 */
+#toc-body .toc-list-item {
+    display: block;
+    -webkit-line-clamp: unset;
+    overflow: visible;
+    text-overflow: clip;
+}
