@@ -1,7 +1,72 @@
-/* 取消目录的两行限制和省略号 */
+/* 目录布局 */
 #toc-body .toc-list-item {
-    display: block;
+    display: grid;
+    grid-template-columns: 0.85rem minmax(0, 1fr);
+    align-items: start;
     -webkit-line-clamp: unset;
     overflow: visible;
     text-overflow: clip;
+    padding: 0.2rem 0;
+}
+
+/* 折叠箭头 */
+#toc-body .toc-toggle {
+    grid-column: 1;
+    margin-top: 0.35em;
+}
+
+/* 目录文字 */
+#toc-body .tocbot-link {
+    grid-column: 2;
+    overflow-wrap: anywhere;
+    line-height: 1.6;
+}
+
+/* 子目录 */
+#toc-body .tocbot-list {
+    grid-column: 1 / -1;
+    padding-left: 0.8rem;
+}
+
+/* 子目录实心圆 */
+#toc-body .toc-list-item .toc-list-item > .toc-toggle-placeholder {
+    visibility: visible;
+    font-size: 0;
+    width: 0.28rem;
+    height: 0.28rem;
+    background-color: currentColor;
+    border-radius: 50%;
+    margin-top: 0.54rem;
+    margin-left: 0.1rem;
+    opacity: 0.65;
+}
+
+/* 取消目录高度限制 */
+#toc-body {
+    max-height: none;
+    overflow: visible;
+}
+
+/* 让完整目录随页面滚动 */
+.sidebar:has(#toc) {
+    position: static;
+}
+
+/* 调整文章页面的三栏布局 */
+@media screen and (min-width: 992px) {
+
+    /* 左侧目录 */
+    .row.nomargin-x:has(> .side-col:first-child #toc)
+    > .side-col:first-child {
+        flex: 0 0 25%;
+        max-width: 25%;
+    }
+
+    /* 右侧留白 */
+    .row.nomargin-x:has(> .side-col:first-child #toc)
+    > .side-col:last-child {
+        flex: 0 0 8.333333%;
+        max-width: 8.333333%;
+    }
+
 }
