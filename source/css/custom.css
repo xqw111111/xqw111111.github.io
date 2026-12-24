@@ -45,10 +45,10 @@
 @media screen and (min-width: 992px) {
 
     .sidebar:has(#toc) {
-        position: sticky;
-        top: 5rem;
-        padding-top: 0;
-        padding-bottom: 0;
+    position: sticky;
+    top: 3rem;
+    padding-top: 2rem;
+    padding-bottom: 0;
     }
 
     /* 目录独立滚动 */
