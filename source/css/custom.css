@@ -41,15 +41,34 @@
     opacity: 0.65;
 }
 
-/* 取消目录高度限制 */
-#toc-body {
-    max-height: none;
-    overflow: visible;
-}
+/* 固定左侧目录 */
+@media screen and (min-width: 992px) {
 
-/* 让完整目录随页面滚动 */
-.sidebar:has(#toc) {
-    position: static;
+    .sidebar:has(#toc) {
+        position: sticky;
+        top: 5rem;
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+
+    /* 目录独立滚动 */
+    #toc-body {
+        max-height: calc(100vh - 9rem);
+        max-height: calc(100dvh - 9rem);
+        overflow-y: auto;
+        overflow-x: hidden;
+        overscroll-behavior: contain;
+        padding-bottom: 1rem;
+    }
+
+    /* 隐藏滚动条，保留滚动功能 */
+    #toc-body {
+        scrollbar-width: none;
+    }
+
+    #toc-body::-webkit-scrollbar {
+        display: none;
+    }
 }
 
 /* 调整文章页面的三栏布局 */
