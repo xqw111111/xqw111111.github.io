@@ -89,3 +89,8 @@
     }
 
 }
+
+/* 优化文章表格第一列的最小宽度 */
+.markdown-body table > thead > tr > th:first-child {
+    min-width: 5em;
+}
