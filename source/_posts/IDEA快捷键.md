@@ -15,6 +15,8 @@ tags:
 | Ctrl + / | 单行注释 |
 | Ctrl + D | 复制当前行 |
 | Ctrl + Alt + L | 格式化代码 |
+| Ctrl + Alt + O | 优化 import，清理无用导入 |
 | Alt + Enter | 快速修复、导入类 |
+| Alt + Insert | 可以选择生成 Getter and Setter, Constructor 等 |
 | Shift + F10 | 运行当前运行配置 |
 | Ctrl + Shift + F10 | 运行当前上下文中的程序 |
