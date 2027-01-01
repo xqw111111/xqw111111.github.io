@@ -94,3 +94,9 @@
 .markdown-body table > thead > tr > th:first-child {
     min-width: 5em;
 }
+
+/* 正文列表缩进 */
+.markdown-body > ul,
+.markdown-body > ol {
+  padding-left: 1.2em;
+}
